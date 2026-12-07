@@ -1,27 +1,3 @@
-// Variável para o formulário
-const form = document.getElementById("formulario-cadastro");
-
-form.addEventListener("submit", function (event){
-    event.preventDefault(); // Impede o recarregamento
-})
-
-// Função para calcular a média
-function calcularMedia(trab, prov){
-
-    const media = (trab + prov) / 2
-    return media;
-}
-
-// Função para Excluir
-function excluirLinha(linha){
-    linha.closest("tr").remove();
-}
-
-// Função para validar campos
-function validarCampos(nome, trabalho, prova){
-    //Reservado
-}
-
 // Funcão para cadastrar alunos
 function cadastrarAluno(){
 
