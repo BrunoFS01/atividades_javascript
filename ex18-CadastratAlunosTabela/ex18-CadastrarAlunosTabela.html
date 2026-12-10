@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- CSS -->
+     <link rel="stylesheet" href="css/style.css">
+    <!-- JavaScript -->
     <script src="Controller/Controller.js" defer></script>
     <script src="Model/CalcularMedia.js" defer></script>
-    <script src="Model/Model.js" defer></script>
     <script src="Model/ValidarCampos.js" defer></script>
     <script src="View/CadastrarAluno.js" defer></script>
     <script src="View/ExcluirAluno.js" defer></script>
@@ -25,11 +27,13 @@
         <label>Nota Prova:</label>
         <input type="number" id="prova" min="0" max="10" step="0.1" required>
 
-        <button type="submit" onclick="cadastrarAluno()">Cadastrar</button>
+        <button type="submit" class="botao1" onclick="cadastrarAluno()">Cadastrar</button>
     </form>
-
+<hr>
+    <h2>Lista de Alunos</h2>
+    <button id="btnConsultarAluno" class="botao2" onclick="obterAluno()">Consultar Alunos</button>
     <!-- Tabela -->
-    <table border="1px">
+    <table>
         <thead>
             <tr>
                 <th>Nome</th>
