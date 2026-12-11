@@ -1,10 +1,7 @@
 var btnConsultar = document.querySelector("#btnConsultarAluno");
 
-btnConsultar.addEventListener("cluck", function () {
-
-    var tbody = document.querySelector("#btnConsultarAluno tbody");
-    tbody.innerHTML = "";
-
+btnConsultar.addEventListener("click", function () {
+    var tbody = document.querySelector("#tabela-notas");
     var listaAlunos = obterAlunos(); // Vem do model
 
     listaAlunos.forEach(function(aluno) {

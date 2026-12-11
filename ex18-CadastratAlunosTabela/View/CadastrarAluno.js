@@ -1,4 +1,4 @@
-// Funcão para cadastrar alunos
+// Funcão para cadastrar alunos pelo formulário
 function cadastrarAluno(){
 
     // Variável para área de adição do conteúdo (no tBody)
@@ -6,8 +6,14 @@ function cadastrarAluno(){
 
     // Variaveis para cada campo do formulário
     const nome = document.getElementById("nome").value;
-    const trabalho = document.getElementById("trabalho").value;
-    const prova = document.getElementById("prova").value;
+    // Também converte as notas para número antes de validar
+    const trabalho = parseFloat(document.getElementById("trabalho").value.replace(",", "."));
+    const prova = parseFloat(document.getElementById("prova").value.replace(",", "."));
+
+    // Valida antes de continuar
+    if (!validarCampos(nome, trabalho, prova)) {
+        return; // Para a execução aqui se houver erro
+    }
 
     // Criar Container
     let tr = document.createElement("tr");
@@ -26,7 +32,7 @@ function cadastrarAluno(){
     td4.innerText = calcularMedia(parseFloat(trabalho), parseFloat(prova));
 
     let td5 = document.createElement("td");
-    td5.innerHTML = '<button id="btn-exc" onclick="excluirLinha(this)">Excluir</button>';
+    td5.innerHTML = '<button id="btn-exc" class="botao3" onclick="excluirLinha(this)">Excluir</button>';
 
     // Adicionar na tr
     tr.appendChild(td1);

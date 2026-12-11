@@ -6,14 +6,18 @@
     <!-- CSS -->
      <link rel="stylesheet" href="css/style.css">
     <!-- JavaScript -->
-    <script src="Controller/Controller.js" defer></script>
     <script src="Model/CalcularMedia.js" defer></script>
     <script src="Model/ValidarCampos.js" defer></script>
+    <script src="Model/alunos.js" defer></script>
     <script src="View/CadastrarAluno.js" defer></script>
     <script src="View/ExcluirAluno.js" defer></script>
+    <script src="View/importarAlunos.js" defer></script>
+    <script src="Controller/Controller.js" defer></script>
+    <script src="Controller/consultar-alunos.js" defer></script>
     <title>Prática 18</title>
 </head>
 <body id="fundo">
+    <article>
     <h1>Prática JavaScript 18 - Cadastrar Alunos em uma Tabela</h1>
 
     <!-- Fornulário -->
@@ -29,9 +33,13 @@
 
         <button type="submit" class="botao1" onclick="cadastrarAluno()">Cadastrar</button>
     </form>
+    </article>
 <hr>
-    <h2>Lista de Alunos</h2>
-    <button id="btnConsultarAluno" class="botao2" onclick="obterAluno()">Consultar Alunos</button>
+    <article class="secao-tabela">
+    <div class="alinhamento1">
+        <h2>Lista de Alunos</h2>
+        <button id="btnConsultarAluno" class="botao2">Consultar Alunos</button>
+    </div>
     <!-- Tabela -->
     <table>
         <thead>
@@ -44,14 +52,9 @@
             </tr>
         </thead>
         <tbody id="tabela-notas">
-            <tr>
-                <td>Patricia</td>
-                <td>10.0</td>
-                <td>10.0</td>
-                <td>10.0</td>
-                <td><button id="btn-exc">Excluir</button></td>
-            </tr>
+           <!-- Corpo inserido pelo firmulário ou JSON -->
         </tbody>
     </table>
+    </article>
 </body>
 </html>

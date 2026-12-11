@@ -1,6 +1,6 @@
 body {
     background-color: rgb(240, 245, 255);
-    margin: 20px;
+    margin: 36px 200px;
     font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
 }
 
@@ -26,8 +26,33 @@ body {
     border-radius: 6px;
 }
 
+.botao3 {
+    background-color: #bb4a4a;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 600;
+    width: 100%;
+    padding: 8px;
+    border: none; /* Remover borda padrão */
+    cursor: pointer;
+    border-radius: 6px;
+}
+
+.secao-tabela {
+    width: fit-content; /* Faz o bloco inteiro ter exatamente a largura da tabela */
+}
+
+.alinhamento1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Empurra o título para a esquerda e o botão para a direita */
+    gap: 16px;
+}
+
+
 table {
     margin-top: 8px;
+    width: 500px;
 }
 
 th, td {
